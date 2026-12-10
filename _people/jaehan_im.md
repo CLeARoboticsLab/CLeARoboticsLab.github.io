@@ -17,4 +17,4 @@ POB 5.204<br>
 2317 Speedway,
 Austin, TX 78712
 
-[Jaehan Im](https://sites.google.com/view/jaehanim/) is a fourth-year Ph.D. student in Aerospace Engineering and Engineering Mechanics at The University of Texas at Austin. Prior to UT, he received the B.S. and M.S. degrees in Aerospace Engineering from the Korea Advanced Institute of Science and Technology (KAIST), Republic of Korea. His research includes game-theoretic coordination, robust equilibrium steering, and air traffic management for advanced air mobility.
+[Jaehan Im](https://iamjaehan.github.io/) is a fourth-year Ph.D. student in Aerospace Engineering and Engineering Mechanics at The University of Texas at Austin. Prior to UT, he received the B.S. and M.S. degrees in Aerospace Engineering from the Korea Advanced Institute of Science and Technology (KAIST), Republic of Korea. His research includes game-theoretic coordination, robust equilibrium steering, and air traffic management for advanced air mobility.
