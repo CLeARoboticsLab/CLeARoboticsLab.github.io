@@ -1,3 +1,7 @@
+- date: 2026-12-21
+  details: >-
+    Our paper <a href="https://arxiv.org/pdf/2609.12278">Amortized Low-Rank Adaptation for Model-Based Reinforcement Learning</a> was accepted to ICLR 2027.
+
 - date: 2026-12-16
   details: >-
     Our paper <a href="https://arxiv.org/pdf/2604.00456">Scaling Chance-Constrained Correlated Equilibrium Computation for Exclusive Resource-Assignment Games</a> was accepted to L-CSS.
