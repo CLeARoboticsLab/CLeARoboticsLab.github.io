@@ -1,5 +1,9 @@
 - date: 2026-12-21
   details: >-
+    Our paper <a href="https://arxiv.org/abs/2510.08794">Stealthy Exploration in Multi-armed Bandits Under Thompson Sampling</a> was accepted to AAMAS 2027.
+
+- date: 2026-12-17
+  details: >-
     Our paper <a href="https://arxiv.org/pdf/2609.12278">Amortized Low-Rank Adaptation for Model-Based Reinforcement Learning</a> was accepted to ICLR 2027.
 
 - date: 2026-12-16
